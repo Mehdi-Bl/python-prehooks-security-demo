@@ -1,0 +1,4 @@
+title = "Python pre-commit security demo"
+
+[extend]
+useDefault = true
